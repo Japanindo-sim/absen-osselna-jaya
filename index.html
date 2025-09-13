@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Absensi OS Selna Jaya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Style untuk input nama agar otomatis kapital */
+        #namaLengkap {
+            text-transform: uppercase;
+        }
+        /* Sembunyikan panah atas/bawah pada input number */
+        input[type=number]::-webkit-inner-spin-button,
+        input[type=number]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        input[type=number] {
+            -moz-appearance: textfield;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="container mx-auto max-w-2xl p-4">
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+            <!-- Header Banner -->
+            <div class="h-48 md:h-64 bg-cover bg-center" style="background-image: url('img/header.jpg');">
+            </div>
+
+            <div class="p-6 md:p-10">
+                <!-- Form Container -->
+                <div id="form-container">
+                    <div class="text-center mb-8">
+                        <h1 class="text-2xl md:text-3xl font-bold text-gray-800">FORM ABSENSI PRESENTASI</h1>
+                        <h2 class="text-2xl md:text-3xl font-bold text-gray-800">OS SELNA JAYA</h2>
+                        <P>Penting nya informasi mengenai kartu telephone & internet di Jepang, Ikuti presentasi nya & WAJIB di simak baik baik ya!</P>
+                    </div>
+
+                    <form id="attendanceForm" class="space-y-6">
+                        <!-- Nama Lengkap -->
+                        <div>
+                            <label for="namaLengkap" class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap</label>
+                            <input type="text" id="namaLengkap" name="Nama Lengkap" class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" placeholder="Contoh: BUDI SANTOSO" required>
+                        </div>
+
+                        <!-- Nomor Whatsapp -->
+                        <div>
+                            <label for="nomorWhatsapp" class="block text-sm font-medium text-gray-700 mb-1">Nomor WhatsApp Aktif</label>
+                            <div class="flex">
+                                <span class="inline-flex items-center px-3 bg-gray-200 border border-r-0 border-gray-300 rounded-l-lg text-gray-600">
+                                    +62
+                                </span>
+                                <input type="number" id="nomorWhatsapp" name="Nomor Whatsapp" class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-r-lg focus:ring-blue-500 focus:border-blue-500" placeholder="81234567890" required>
+                            </div>
+                        </div>
+                        
+                        <!-- Akun Social Media -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="platformSosmed" class="block text-sm font-medium text-gray-700 mb-1">Akun Facebook/Instagram</label>
+                                <select id="platformSosmed" name="Platform Sosmed" class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                                    <option value="Facebook">Facebook</option>
+                                    <option value="Instagram">Instagram</option>
+                                    <option value="Tidak Punya">Tidak Punya</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="usernameSosmed" class="block text-sm font-medium text-gray-700 mb-1">Username</label>
+                                <input type="text" id="usernameSosmed" name="Username Sosmed" class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" placeholder="username.anda">
+                            </div>
+                        </div>
+
+                        <!-- Akun TikTok -->
+                        <div>
+                            <label for="akunTiktok" class="block text-sm font-medium text-gray-700 mb-1">Nama Akun TikTok</label>
+                            <input type="text" id="akunTiktok" name="Akun Tiktok" class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" placeholder="@username_tiktok" required>
+                        </div>
+
+                        <!-- Tanggal Keberangkatan -->
+                        <div>
+                            <label for="tanggalKeberangkatan" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Keberangkatan ke Jepang</label>
+                            <input type="date" id="tanggalKeberangkatan" name="Tanggal Keberangkatan" class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        </div>
+
+                        <!-- Nama Program / Perusahaan -->
+                        <div>
+                            <label for="namaProgram" class="block text-sm font-medium text-gray-700 mb-1">Nama Program / Perusahaan</label>
+                            <input type="text" id="namaProgram" name="Program/Perusahaan" class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" placeholder="Contoh: Tokutei Ginou / Mitsubishi Motor LTD." required>
+                        </div>
+                        
+                        <!-- Training Center -->
+                        <div>
+                            <label for="trainingCenter" class="block text-sm font-medium text-gray-700 mb-1">Berangkat dari Training Center</label>
+                            <select id="trainingCenter" name="Training Center" class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                                <option value="" disabled selected>Pilih salah satu</option>
+                                <option value="Depok">Depok</option>
+                                <option value="Cileungsi">Cileungsi</option>
+                                <option value="Bandung">Bandung</option>
+                                <option value="Cibubur">Cibubur</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Pernyataan -->
+                        <div class="flex items-start">
+                            <div class="flex items-center h-5">
+                                <input id="pernyataan" name="pernyataan" type="checkbox" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300 rounded" required>
+                            </div>
+                            <div class="ml-3 text-sm">
+                                <label for="pernyataan" class="font-medium text-gray-700">Saya menyatakan bahwa data yang saya berikan adalah benar dan valid.</label>
+                            </div>
+                        </div>
+
+                        <!-- Tombol Submit -->
+                        <div>
+                            <button type="submit" id="submitButton" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-all">
+                                Kirim Data
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <p id="formMessage" class="mt-4 text-center text-sm text-green-600"></p>
+                    
+                    <div class="mt-8 text-center text-xs text-gray-500">
+                        <p>Data yang Anda berikan akan tersimpan dengan aman dan hanya digunakan untuk keperluan pendataan OS Selna Jaya. Kami menjamin kerahasiaan informasi pribadi Anda.</p>
+                    </div>
+                </div>
+
+                <!-- Thank You Message -->
+                <div id="thankYouMessage" class="hidden text-center py-10">
+                     <svg class="mx-auto h-12 w-12 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <h2 class="mt-4 text-2xl font-bold text-gray-800">Terima Kasih!</h2>
+                    <p class="mt-2 text-gray-600">Data Anda telah berhasil kami terima. Semoga perjalanan Anda lancar dan sukses selalu menyertai Anda di Jepang. Jaga nama baik diri sendiri, keluarga, dan Indonesia.</p>
+                    <button onclick="location.reload()" class="mt-6 py-2 px-5 border border-transparent rounded-lg shadow-sm text-sm font-medium text-white bg-blue-600 hover:bg-blue-700">Isi Form Lagi</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('attendanceForm');
+        const submitButton = document.getElementById('submitButton');
+        const formMessage = document.getElementById('formMessage');
+        const formContainer = document.getElementById('form-container');
+        const thankYouMessage = document.getElementById('thankYouMessage');
+        
+        // GANTI DENGAN URL WEB APP GOOGLE SCRIPT ANDA
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbwTWxGHJa5DFn7z-jx9DYiiZ-h6tKBVP9dguMPpBShNM_A8tdbFNQz07BJwRntCDLdU/exec';
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            
+            // Validasi tambahan jika diperlukan
+            const platform = document.getElementById('platformSosmed').value;
+            const username = document.getElementById('usernameSosmed').value;
+            if (platform !== 'Tidak Punya' && !username) {
+                formMessage.textContent = 'Harap isi username untuk platform sosial media yang dipilih.';
+                formMessage.className = 'mt-4 text-center text-sm text-red-600';
+                return;
+            }
+
+            submitButton.disabled = true;
+            submitButton.innerHTML = `
+                <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                Mengirim...
+            `;
+            formMessage.textContent = '';
+            
+            const formData = new FormData(form);
+            const fullWhatsapp = '+62' + formData.get('Nomor Whatsapp');
+            formData.set('Nomor Whatsapp', fullWhatsapp);
+
+            fetch(scriptURL, { method: 'POST', body: formData })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.result === 'success') {
+                        formContainer.classList.add('hidden');
+                        thankYouMessage.classList.remove('hidden');
+                        form.reset();
+                    } else {
+                        throw new Error(data.message || 'Terjadi kesalahan.');
+                    }
+                })
+                .catch(error => {
+                    console.error('Error!', error.message);
+                    formMessage.textContent = 'Gagal mengirim data. Silakan coba lagi.';
+                    formMessage.className = 'mt-4 text-center text-sm text-red-600';
+                })
+                .finally(() => {
+                    submitButton.disabled = false;
+                    submitButton.innerHTML = 'Kirim Data';
+                });
+        });
+        
+        // Logika untuk mengosongkan username jika 'Tidak Punya' dipilih
+        document.getElementById('platformSosmed').addEventListener('change', function() {
+            const usernameInput = document.getElementById('usernameSosmed');
+            if (this.value === 'Tidak Punya') {
+                usernameInput.value = '';
+                usernameInput.disabled = true;
+                usernameInput.placeholder = 'Tidak diperlukan';
+            } else {
+                usernameInput.disabled = false;
+                usernameInput.placeholder = 'username.anda';
+            }
+        });
+
+    </script>
+</body>
+</html>
